@@ -11,11 +11,11 @@
 - Version: 26.04.1
 - Customization Tool: Cubic
 
-## Fitur Utama 
-1. **Custom Boot Splash (Plymouth):** Layar *booting* khusus beridentitas EduTeacher OS. 
-2. **Clean Desktop & Plank Dock:** Tampilan desktop bebas ikon pengganggu dengan *dock* animasi *zoom* berisi LibreOffice, OpenBoard, KAlgebra, Firefox, dan Asisten AI. 
-3. **Asisten AI Guru (Mode Chromeless):** Akses langsung ke Gemini (`https://gemini.google.com`) dalam jendela aplikasi mandiri menggunakan `epiphany-browser --application-mode`. 
-4. **Konfigurasi Regional Indonesia:** Zona waktu otomatis diatur ke `Asia/Jakarta` (WIB).
+## Fitur Utama
+1. **Asisten AI Guru (Gemini):** Akses layanan AI Gemini melalui jendela aplikasi mandiri menggunakan `epiphany-browser --application-mode`.
+2. **LibreOffice:** Aplikasi perkantoran untuk membantu tenaga pendidik membuat dan mengelola dokumen, mengolah data, serta menyusun materi presentasi.
+3. **OpenBoard:** Aplikasi papan tulis digital interaktif untuk mendukung kegiatan pembelajaran dan penyampaian materi di kelas.
+
 
 ## Struktur Repository
 - packages/: daftar paket aplikasi.
