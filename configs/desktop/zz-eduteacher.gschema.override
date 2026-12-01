@@ -1,0 +1,22 @@
+[org.gnome.shell]
+disabled-extensions=['ding@rastersoft.com']
+enabled-extensions=['ubuntu-dock@ubuntu.com']
+favorite-apps=['firefox_firefox.desktop', 'org.gnome.Nautilus.desktop', 'libreoffice-writer.desktop', 'libreoffice-calc.desktop', 'libreoffice-impress.desktop', 'ch.openboard.OpenBoard.desktop', 'org.kde.kalgebra.desktop', 'rpp-generator-ai.desktop']
+
+[org.gnome.shell.extensions.dash-to-dock]
+dock-position='BOTTOM'
+extend-height=false
+dock-fixed=true
+dash-max-icon-size=48
+show-apps-at-top=false
+show-trash=false
+show-mounts=false
+transparency-mode='FIXED'
+background-opacity=0.65
+
+[org.gnome.desktop.interface]
+enable-animations=true
+gtk-theme='Yaru-blue'
+icon-theme='Yaru-blue'
+cursor-theme='Yaru'
+color-scheme='default'

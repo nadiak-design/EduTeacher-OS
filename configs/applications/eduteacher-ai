@@ -1,0 +1,20 @@
+#!/bin/bash
+PROFILE_DIR="$HOME/snap/firefox/common/eduteacher-gemini"
+mkdir -p "$PROFILE_DIR/chrome"
+rm -f "$PROFILE_DIR/lock" "$PROFILE_DIR/.parentlock" 2>/dev/null || true
+
+cat << 'CSS' > "$PROFILE_DIR/chrome/userChrome.css"
+#TabsToolbar, #nav-bar, #PersonalToolbar { visibility: collapse !important; }
+CSS
+
+cat << 'JS' > "$PROFILE_DIR/user.js"
+user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+user_pref("browser.shell.checkDefaultBrowser", false);
+user_pref("datareporting.policy.dataSubmissionEnabled", false);
+user_pref("toolkit.telemetry.reportingpolicy.firstRun", false);
+user_pref("browser.startup.homepage_override.mstone", "ignore");
+user_pref("permissions.default.desktop-notification", 2);
+user_pref("dom.webnotifications.enabled", false);
+JS
+
+exec firefox --no-remote --profile "$PROFILE_DIR" --new-window "https://gemini.google.com"

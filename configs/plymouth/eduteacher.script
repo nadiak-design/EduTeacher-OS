@@ -1,0 +1,36 @@
+Window.SetBackgroundTopColor(0.0706, 0.0784, 0.1020);
+Window.SetBackgroundBottomColor(0.0706, 0.0784, 0.1020);
+
+logo_img = Image("logo.png");
+logo_spr = Sprite(logo_img);
+logo_spr.SetX(Window.GetWidth() / 2 - logo_img.GetWidth() / 2);
+logo_spr.SetY(Window.GetHeight() / 2 - logo_img.GetHeight() / 2 - 25);
+logo_spr.SetOpacity(1);
+
+bar_w = 300;
+bar_h = 6;
+bar_x = Window.GetWidth() / 2 - bar_w / 2;
+bar_y = Window.GetHeight() / 2 + logo_img.GetHeight() / 2 + 20;
+
+track_img = Image("track.png");
+track_spr = Sprite(track_img);
+track_spr.SetX(bar_x);
+track_spr.SetY(bar_y);
+track_spr.SetZ(1);
+
+bar_raw = Image("bar.png");
+bar_spr = Sprite();
+bar_spr.SetX(bar_x);
+bar_spr.SetY(bar_y);
+bar_spr.SetZ(2);
+
+tick = 0;
+fun refresh_callback() {
+    tick++;
+    # Progress halus asimtotik dari 5% hingga 96% selama boot berlangsung
+    p = 0.05 + 0.91 * (1.0 - 1.0 / (1.0 + tick * 0.0045));
+    cur_w = Math.Int(bar_w * p);
+    if (cur_w < 8) cur_w = 8;
+    bar_spr.SetImage(bar_raw.Scale(cur_w, bar_h));
+}
+Plymouth.SetRefreshFunction(refresh_callback);

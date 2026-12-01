@@ -1,0 +1,12 @@
+#Paket yang ditambahkan ke EduTeacher OS
+
+openboard
+kalgebra
+epiphany-browser
+plank
+dconf-cli
+flameshot
+pdfarranger
+tuxpaint
+stellarium
+geogebra

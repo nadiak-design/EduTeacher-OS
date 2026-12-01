@@ -1,0 +1,34 @@
+
+# File sementara
+.tmp
+.temp
+.log
+.bak
+~
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File konfigurasi editor
+.vscode/
+.idea/
+
+# File hasil build dan paket
+.iso
+.deb
+.img
+.vdi
+.vbox
+.ova
+
+# File arsip dan backup
+.zip
+.tar
+.tar.gz
+.7z
+
+# Cache
+.cache/
+__pycache__/

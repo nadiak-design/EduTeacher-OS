@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=EduTeacher Dock Lock
+Exec=sh -c "sleep 2 && gnome-extensions disable ding@rastersoft.com; gnome-extensions enable ubuntu-dock@ubuntu.com"
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

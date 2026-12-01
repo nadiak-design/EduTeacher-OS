@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=RPP Generator & Asisten AI Guru
+GenericName=Pembuat RPP Otomatis
+Comment=Asisten AI Gemini untuk menyusun RPP dan Modul Ajar guru
+Keywords=RPP;AI;Gemini;Modul Ajar;Guru;EduTeacher;
+Exec=/usr/local/bin/eduteacher-ai
+Icon=applications-science
+Terminal=false
+Categories=Education;Office;

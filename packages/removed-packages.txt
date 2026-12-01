@@ -1,0 +1,17 @@
+
+# Paket yang dihapus dari EduTeacher OS
+
+aisleriot
+gnome-mahjongg
+gnome-mines
+gnome-sudoku
+transmission-gtk
+thunderbird
+rhythmbox
+totem
+remmina
+gnome-2048
+gnome-taquin
+gnome-tetravex
+quadrapassel
+swell-foop

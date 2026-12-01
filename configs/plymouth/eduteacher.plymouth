@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=EduTeacher
+Description=EduTeacher OS Boot Splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/eduteacher
+ScriptFile=/usr/share/plymouth/themes/eduteacher/eduteacher.script

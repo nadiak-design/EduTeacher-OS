@@ -1,0 +1,5 @@
+polkit.addRule(function(action, subject) {
+    if (subject.user == "eduteacher" || subject.isInGroup("sudo")) {
+        return polkit.Result.YES;
+    }
+});
